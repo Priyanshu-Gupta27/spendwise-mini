@@ -3,13 +3,11 @@ frontend:
   phases:
     preBuild:
       commands:
-        - echo "Static site: no dependencies to install"
+        - npm install
     build:
       commands:
-        - echo "Deploying HTML, CSS and JavaScript"
+        - npm run build
   artifacts:
-    baseDirectory: .
+    baseDirectory: dist
     files:
       - '**/*'
-  cache:
-    paths: []
